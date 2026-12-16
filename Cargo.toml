@@ -1,0 +1,9 @@
+[package]
+name = "padtest"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[dependencies]
+eframe = "0.29"
+sdl2 = { version = "0.37", features = ["bundled", "static-link"] }

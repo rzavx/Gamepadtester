@@ -1,4 +1,4 @@
-# PadTest
+# GamePadTester
 
 A desktop gamepad tester written in Rust
 
